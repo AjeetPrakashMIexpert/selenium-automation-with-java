@@ -15,7 +15,7 @@ public class TestSet {
 		s.add(20);
 		s.add(30);
 		s.add(40);
-		s.add(10);
+		s.add(100);
 		
 		System.out.println(s);
 		
